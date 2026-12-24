@@ -83,6 +83,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
     },
     {
+      url: `${base}/imedia-pro`,
+      lastModified: new Date('2026-12-24'),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
+    {
+      url: `${base}/imedia-pro/privacy`,
+      lastModified: new Date('2026-12-24'),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
+    {
       url: `${base}/privacy`,
       lastModified: new Date('2026-04-12'),
       changeFrequency: 'yearly',
